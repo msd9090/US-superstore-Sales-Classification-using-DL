@@ -58,5 +58,6 @@ Inference: The trained model is saved as us_market_model.pth (PyTorch) or can be
 This project demonstrates two different philosophies in AI:
 
 PyTorch: Provided granular control over the training loop, allowing for custom gradient handling.
+#DataScience #MachineLearning #DeepLearning #PyTorch #TensorFlow #DataVisualization #US-Superstore #Python
 
 TensorFlow: Showcased the ease of use with the Sequential API and automated EarlyStopping logic.
